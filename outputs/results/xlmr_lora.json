@@ -1,0 +1,42 @@
+{
+  "metrics": {
+    "spanish": {
+      "accuracy": 0.958,
+      "precision": 0.5,
+      "recall": 0.479,
+      "f1": 0.48927477017364657,
+      "auc_roc": NaN
+    },
+    "chinese": {
+      "accuracy": 0.958,
+      "precision": 0.5,
+      "recall": 0.479,
+      "f1": 0.48927477017364657,
+      "auc_roc": NaN
+    },
+    "arabic": {
+      "accuracy": 0.756,
+      "precision": 0.7226794550519634,
+      "recall": 0.7468449031966947,
+      "f1": 0.7296866137266024,
+      "auc_roc": 0.8173075567212374
+    }
+  },
+  "params": {
+    "spanish": {
+      "total_params": 278932228,
+      "trainable_params": 887042,
+      "trainable_pct": 0.318
+    },
+    "chinese": {
+      "total_params": 278932228,
+      "trainable_params": 887042,
+      "trainable_pct": 0.318
+    },
+    "arabic": {
+      "total_params": 278932228,
+      "trainable_params": 887042,
+      "trainable_pct": 0.318
+    }
+  }
+}
